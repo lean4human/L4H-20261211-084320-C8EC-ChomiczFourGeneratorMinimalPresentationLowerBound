@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-084320-C8EC-ChomiczFourGeneratorMinimalPresentationLowerBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $S$ be any numerical semigroup of embedding dimension $e(S)=4$. Write $t(S)$ for its type and $\\eta(S)$ for the cardinality of a minimal presentation. Chomicz conjectures that\n\n$$\\eta(S)\\geq t(S)+1.$$",
+          "title": "Chomicz’s lower bound conjecture for minimal presentations in embedding dimension four",
+          "value": "The conjecture strengthens the lower bound for the cardinality of minimal presentations in terms of type for all numerical semigroups of embedding dimension four. The paper gives examples attaining the proposed bound."
+        },
+        "zh": {
+          "statement": "设 $S$ 为任意嵌入维数 $e(S)=4$ 的数值半群，以 $t(S)$ 表示其型数，以 $\\eta(S)$ 表示其最小表示的基数。Chomicz 猜想\n\n$$\\eta(S)\\geq t(S)+1.$$",
+          "title": "Chomicz 关于嵌入维数为四的数值半群最小表示基数下界的猜想",
+          "value": "该猜想加强了所有嵌入维数为四的数值半群中以型数衡量最小表示基数的下界。原文给出了达到猜想下界的例子。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Kazimierz Chomicz"
+        ],
+        "locator": "Section Five, page Twenty-Eight, Conjecture Five dot One. The definitions of numerical semigroup, embedding dimension, type and minimal presentation are on page One in Section One.",
+        "path": "README.md",
+        "prior_credit": "Kazimierz Chomicz proposed the conjecture in the first version of the cited preprint, dated September 3, 2026.",
+        "revision": "30fd26cd2892ef2128a1ccb0eb90ea485fbacf95",
+        "sha256": "6b6f173fcadb026c19feaf7b4723f3aa93f2dacfa2beaf42b3dd608262103784"
+      },
+      "state": "preparing",
+      "target_digest": "0f7395cdd39f12beae95d9679ec328f23262de8293ee1bc71f5cae02939b8f0b"
+    }
+  }
 }
