@@ -24,6 +24,30 @@
           "value": "该猜想加强了所有嵌入维数为四的数值半群中以型数衡量最小表示基数的下界。原文给出了达到猜想下界的例子。"
         }
       },
+      "review": {
+        "boundary_cases": "The additive identity is represented by the zero vector and is excluded from pseudo-Frobenius test summands. Equality is allowed, and the conjecture includes both primary and secondary semigroups.",
+        "correspondence": {
+          "conclusion": "The target compares the type incremented by one, on the smaller side, with the number of pairs in a minimal presentation, on the larger side.",
+          "correspondence": "The weighted image and its kernel encode the semigroup and factorization map. The definition of generated congruence uses all congruences containing the selected pairs and tests containment of the entire kernel.",
+          "definitions": "Section One defines the cofinite numerical semigroup, minimal generators, pseudo-Frobenius numbers over the integers, the type, the factorization kernel congruence and the cardinality of a minimal presentation.",
+          "hypotheses": "The target ranges over four distinct positive generators with cofinite image and no redundant coordinate, and over finite sets of kernel pairs that are inclusion-minimal among presentations.",
+          "reviewer": "site-review-W2NxioV9Bv3iPZRPQYKg4rXwFETOwfYRNY46N85GI4E",
+          "scope": "All semigroups of embedding dimension four are included. The two boundary Betti degree questions for ordered secondary semigroups and the previously settled question of boundedness are separately located in the paper.",
+          "source_statement": "Section Five, page twenty-eight, Conjecture Five dot One asks for the lower bound of one more than the type on the cardinality of a minimal presentation of every numerical semigroup of embedding dimension four."
+        },
+        "dependencies": "The frozen target imports Mathlib and defines the auxiliary objects locally. The correspondence uses the definitions and invariance on page one and the existence of minimal presentations described in Section Three.",
+        "domains": "Factorizations and generator tuples have four natural-number coordinates. Pseudo-Frobenius candidates and membership tests are over the integers. Presentations are finite sets of pairs of factorizations.",
+        "evidence": {
+          "audit_sha256": "c61b7bd26f374225686a7e87ecd892ab4bd67d7057dc764f2cf773eaa3b1bca6",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d7fc8bcbf715535d7464436f1489bad734436d3facdd44685326b6d58f597e8b"
+        },
+        "nonvacuity": "Section Five lists attaining dimension-four examples and Theorem Three dot One describes minimal presentations. On every admissible tuple a positive generator bounds the pseudo-Frobenius candidates below and cofiniteness bounds them above.",
+        "preparer": "site-publication-30fd26cd2892ef2128a1ccb0eb90ea485fbacf95",
+        "reviewer": "site-review-W2NxioV9Bv3iPZRPQYKg4rXwFETOwfYRNY46N85GI4E",
+        "source_sha256": "6b6f173fcadb026c19feaf7b4723f3aa93f2dacfa2beaf42b3dd608262103784",
+        "target_digest": "0f7395cdd39f12beae95d9679ec328f23262de8293ee1bc71f5cae02939b8f0b"
+      },
       "source": {
         "authors": [
           "Kazimierz Chomicz"
@@ -34,7 +58,7 @@
         "revision": "30fd26cd2892ef2128a1ccb0eb90ea485fbacf95",
         "sha256": "6b6f173fcadb026c19feaf7b4723f3aa93f2dacfa2beaf42b3dd608262103784"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "0f7395cdd39f12beae95d9679ec328f23262de8293ee1bc71f5cae02939b8f0b"
     }
   }
